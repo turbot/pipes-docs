@@ -82,17 +82,6 @@
               "using/powerpipe/snapshots",
               "using/powerpipe/mods"
             ]
-          },
-          {
-            "type": "category",
-            "id": "using_flowpipe",
-            "link": "using/flowpipe",
-            "items": [
-              "using/flowpipe/pipelines",
-              "using/flowpipe/triggers",
-              "using/flowpipe/mods",
-              "using/flowpipe/executions"
-            ]
           }
         ]
       },
@@ -105,7 +94,6 @@
           "workspaces/pipes",          
           "workspaces/members",
           "workspaces/connections",
-          "workspaces/notifiers",
           "workspaces/activity",
           "workspaces/usage"
           
@@ -121,8 +109,7 @@
           "integrations/azure",
           "integrations/gcp",
           "integrations/github",
-          "integrations/gitlab",
-          "integrations/slack"
+          "integrations/gitlab"
 
         ]
       },
@@ -139,7 +126,6 @@
             "items": [
               "accounts/developer/workspaces",
               "accounts/developer/integrations",
-              "accounts/developer/notifiers",
               "accounts/developer/activity",
 
               {
@@ -170,7 +156,6 @@
               },
               "accounts/org/integrations",
               "accounts/org/connections",
-              "accounts/org/notifiers",
               "accounts/org/activity",
 
               {
@@ -203,7 +188,6 @@
               },
               "accounts/tenant/integrations",
               "accounts/tenant/connections",
-              "accounts/tenant/notifiers",
               "accounts/tenant/activity",
 
               {

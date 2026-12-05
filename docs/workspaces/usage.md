@@ -25,7 +25,7 @@ Charts for the workspace usage dimensions appear below.  You can select the date
 
 The **Compute (mins)** chart shows you your cumulative compute usage as well as your compute usage for each day in the specified date range, broken down by type:
 - **Database Compute** includes time spent running the workspace database instance.  This includes any time spent running queries, as well as the 5-minute idle timeout.
-- **Process Compute** includes time running all pipeline processes such as scheduled snapshots, Flowpipe pipelines & triggers, and Datatank updates.
+- **Process Compute** includes time running all pipeline processes such as scheduled snapshots and Datatank updates.
 
 The **DB Volume (GB)** chart details your total in-use database volume usage per day, broken down by type:
 - **Used Database Storage** represents the size of the workspace database volume.

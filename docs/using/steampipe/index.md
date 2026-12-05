@@ -8,9 +8,9 @@ sidebar_label: Steampipe
 
 Your workspace includes a hosted [Steampipe](https://steampipe.io) database.  Steampipe exposes APIs and services as a high-performance relational database, enabling you to write SQL-based queries to explore dynamic data.
 
-Your Steampipe instance is built on PostgreSQL, and it is available via a publicly available endpoint, allowing you to connect from a remote Steampipe, Powerpipe, or Flowpipe client or from many other [third-party tools](https://turbot.com/pipes/docs/connect).
+Your Steampipe instance is built on PostgreSQL, and it is available via a publicly available endpoint, allowing you to connect from a remote Steampipe or Powerpipe client or from many other [third-party tools](https://turbot.com/pipes/docs/connect).
 
-Your Steampipe database is accessible from all the pipes in your workspace. You can query your Steampipe database from the Turbot Pipes web console, share snapshots of your queries, and even run snapshots on a schedule. You can visualize your data with Powerpipe benchmarks and dashboards and query the database in your Flowpipe pipelines.   
+Your Steampipe database is accessible from all the pipes in your workspace. You can query your Steampipe database from the Turbot Pipes web console, share snapshots of your queries, and even run snapshots on a schedule. You can visualize your data with Powerpipe benchmarks and dashboards.
 
 You can accelerate your queries with a Datatank. With Datatank, you can proactively query connections at regular intervals and store the results in a persistent schema. You can then query the stored results instead of the live schemas, resulting in reduced query latency (at the expense of data freshness).
 
