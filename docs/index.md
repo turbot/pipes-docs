@@ -38,7 +38,7 @@ identifier for your workspace and must be unique across your workspaces.  You ca
 
 ## Set up a Connection
 
-You are now prompted to create a [Connection](/pipes/docs/using/steampipe/connections).  A **connection** provides a way for Pipes to interact with an external service or system and may be used from Steampipe, Flowpipe, or Powerpipe.
+You are now prompted to create a [Connection](/pipes/docs/using/steampipe/connections).  A **connection** provides a way for Pipes to interact with an external service or system and may be used from Steampipe or Powerpipe.
 
 
 <img src="/images/docs/pipes/gs_new_connection.png" width="400pt"/>

@@ -32,7 +32,7 @@ Charts for the 3 usage dimensions appear below.  You can select the date range f
 
 The **Compute (mins)** chart shows you your cumulative compute usage as well as your compute usage for each day in the specified date range, broken down by type:
 - **Database Compute** includes time spent running all workspace database instances.  This includes any time spent running queries, as well as the 5-minute idle timeout.
-- **Process Compute** includes time running all pipeline processes such as scheduled snapshots, Flowpipe pipelines & triggers, and Datatank updates.
+- **Process Compute** includes time running all pipeline processes such as scheduled snapshots and Datatank updates.
 
 
 <br />

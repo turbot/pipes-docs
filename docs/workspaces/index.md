@@ -11,7 +11,6 @@ security, operational, or organizational purposes.  Your workspace includes:
 web console, run queries or controls from a remote Powerpipe or Steampipe CLI instance, or
 connect to your workspace from many third-party tools.
 - Your own hosted [Powerpipe](/pipes/docs/using/powerpipe/) server, providing secure access to your benchmarks and dashboards from any mod hosted in a public or private GitHub repository.
-- Your own hosted [Flowpipe](/pipes/docs/using/flowpipe/) server allowing you to run pipelines and set up always-on triggers to run your pipelines automatically on a schedule or in response to events.
 
 
 ## Creating Workspaces
