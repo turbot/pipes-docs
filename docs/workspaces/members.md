@@ -34,6 +34,8 @@ To remove a user from the organization, select the options menu button
 access to all workspaces in the organization, and you cannot revoke their access
 at the workspace level.
 
+When a user loses access to a workspace, for example because you remove them from the workspace or the organization, Turbot Pipes also removes their login to the workspace database. Tables, views and functions they created in the database are kept. They pass to the workspace's members, who can use, change or drop them.
+
 ## Last Activity
 
 The **Last Activity** column represents the most recent date on which an activity was performed by a user in a workspace. This includes actions such as accessing the workspace, running Steampipe queries, or interacting with any resources within the workspace. It serves as a useful indicator of user engagement, providing insights into workspace activity trends.
